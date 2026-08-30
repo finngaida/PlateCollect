@@ -1,10 +1,12 @@
+
+
 PlateCollect
 =========
 
 ![ScreenShot](http://finngaida.de/img/yrs.png)
 
 An app created for #JugendHackt in Berlin 7.-8. Sep 2013. 
-NOTE: This project uses iOS SDK 7 and XCode 5. You need to have a registered Apple Developer account to contribute.
+NOTE: This project uses iOS SDK 7 and Xcode 5. You need to have a registered Apple Developer account to contribute.
 
 ## Project description
 Germany's recent history is tainted by the events surrounding the fate of the Jewish people during the reign of the "Third Reich”.  The Nazis were responsible for the murdering of millions in Germany and the rest of Europe rounding up victims for their religious beliefs, ethnic origins, political leanings or sexual orientation. In Berlin alone tens of thousands were deported to death camps.
